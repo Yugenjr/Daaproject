@@ -1,0 +1,12 @@
+{
+  "times": [1,2,5,10],
+  "algorithm": "backtracking",
+  "total_time": 17,
+  "steps": [
+    {"who": [0,1], "direction": "L->R", "time": 2},
+    {"who": [0], "direction": "R->L", "time": 1},
+    {"who": [2,3], "direction": "L->R", "time": 10},
+    {"who": [1], "direction": "R->L", "time": 2},
+    {"who": [0,1], "direction": "L->R", "time": 2}
+  ]
+}
